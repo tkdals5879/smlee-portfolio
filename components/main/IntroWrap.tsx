@@ -2,7 +2,7 @@ import Link from "next/link"
 
 export default function IntroWrap () {
   return (
-    <div className="intro-wrap gap-7 grid grid-cols-2">
+    <div className="intro-wrap gap-7 grid grid-cols-2 mt-5">
           <div className="text-zone flex flex-col">
             <h1 className="text-3xl font-extrabold mb-1">Sangmin Lee</h1>
             <p className="text-ghost font-medium mb-4">Frontend Developer</p>
